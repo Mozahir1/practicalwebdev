@@ -8,7 +8,8 @@
     :root { --bg: #00232b; --accent: #7fe3e0; --font: 'Trebuchet MS', sans-serif; }
     .tilter { position: relative; width: 220px; height: 220px; margin: 110px auto; transition: transform 1s; }
     .tilter.tilted { transform: rotate(98deg); }
-    .tilter .pic { margin: 0; }
+    .tilter .planet { margin: 0; background: radial-gradient(circle at 35% 30%, #b8f4f0, #7fe3e0 60%, #3a8f93); }
+    .ring { border: 6px solid rgba(200, 255, 255, 0.6); }
     .axis { position: absolute; top: -40px; width: 100%; text-align: center; color: white; font-size: 24px; }
   </style>
 </head>
@@ -17,13 +18,16 @@
   <h1>Its Uranus! The tilted one.</h1>
   <div class="tilter" id="tilter">
     <div class="axis">&uarr; North</div>
-    <img class="pic" src="../images/placeholder.svg" alt="Uranus">
+    <div class="planet" role="img" aria-label="Uranus with its thin rings"><div class="ring"></div></div>
   </div>
   <div style="text-align: center;"><button onclick="tiltPlanet()">Tilt Uranus</button></div>
 
   <p class="t">Uranus is the seventh planet from the Sun, an ice giant with a pale blue-green color from the methane in its atmosphere. It is tipped over on its side, so it basically rolls around the Sun instead of spinning upright.</p>
   <h2>Quick facts</h2>
   <ul class="facts"><li>Uranus is about 31,500 miles (50,700 km) across, about 4 Earths wide.</li><li>It is about 1.8 billion miles from the Sun.</li><li>One day is about 17 hours, and one year is 84 Earth years.</li><li>Its axis is tilted about 98 degrees.</li><li>It has about 28 known moons, and its atmosphere reaches about -371°F (-224°C).</li></ul>
+
+  <div style="text-align: center;"><img src="../images/uranus.png" alt="Uranus captured by the James Webb Space Telescope" style="width: 300px; height: auto;"></div>
+  <p class="t">This image of Uranus was captured by the James Webb Space Telescope, which launched in 2021. It shows the planet's pale blue-green color and its faint rings, which are difficult to see from Earth.</p>
 
   <script>
     // Tilt button: rotates Uranus between upright and its real tilt (about 98 degrees).
