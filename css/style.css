@@ -23,7 +23,7 @@ nav {
   margin: 0 -16px 10px; padding: 10px;
   background: rgba(0, 0, 0, 0.85); border-bottom: 2px solid var(--accent);
 }
-nav a { color: var(--accent); text-decoration: none; font-size: 18px; }
+nav a { color: var(--accent); text-decoration: none; font-size: 18px; font-family: "Trebuchet MS", sans-serif; }  /* same font on every page */
 nav a:hover { text-decoration: underline; }
 
 h1 { color: var(--accent); font-size: 40px; text-align: center; }
@@ -41,6 +41,7 @@ h2 { color: var(--accent); text-align: center; }
   border: 16px solid rgba(220, 190, 120, 0.7); border-radius: 50%;
   transform: rotateX(75deg);
 }
+button, input { font-family: inherit; }
 button { font-size: 18px; padding: 8px 16px; margin: 6px; cursor: pointer; }
 input { font-size: 18px; padding: 6px; }
 .pic { display: block; width: 220px; height: 220px; margin: 30px auto; }
